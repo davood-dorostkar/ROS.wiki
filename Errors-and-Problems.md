@@ -1,4 +1,8 @@
-### If not recognizing ROS syntax, edit your settings inside `ros_ws/.vscode/c_cpp_properties.json` as this:
+## If not recognizing ROS syntax:
+### Edit your settings inside `ros_ws/.vscode/c_cpp_properties.json` as this.
+### Also make sure you have these plugins installed: 
+**ROS, CMake, C/C++, Clang-format**
+### enter `catkin_make`
 ```
 {
   "configurations": [
