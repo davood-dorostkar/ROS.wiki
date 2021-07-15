@@ -1,4 +1,4 @@
-### If not recognizing ROS syntax, edit your `c_cpp_properties.json` file which is inside `ros_ws/.vscode` folder as this:
+### If not recognizing ROS syntax, edit your settings inside `ros_ws/.vscode/c_cpp_properties.json` as this:
 ```
 {
   "configurations": [
