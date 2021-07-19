@@ -32,10 +32,32 @@ int main(int argc, char **argv)
     return 0;
 }
 ```
-Here we have a node called `planner`. The two first lines initialize the node. The next lines introduce the node as a publisher and subscriber respectively. The `advertise` line does not publish anything (just defines) until you publish the publisher object (here `velocityCommand`). Here it publishes to the `/turtle1/cmd_vel` topic which has a message of types `geometry_msgs::Twist`.<br>
+Here we have a node called `planner`. The two first lines initialize the node. The next lines introduce the node as a publisher and subscriber respectively. The `advertise` line does not publish anything (just defines) until you publish the publisher object (here `velocityCommand`). Here it publishes to the `/turtle1/cmd_vel` topic which has a message of types `geometry_msgs::Twist`. You can then publish it like:
+```
+velocityCommand.publish(velocity_msg);
+
+```
 
 However, the subscriber line is enough as soon as you define the callback function (here `updatePose`). Here it is subscribing to the `/turtle1/pose` topic that has a message of type `turtlesim::Pose::ConstPtr`<br>
 
-The `ros::Rate` object handles the frequency at which data transfer is being done. <br>
+The `ros::Rate` object handles the frequency at which data transfer is being done. You can then execute it like:
+```
+ros::Rate loop(100);
+.
+.
+.
+loop.sleep();
+```
 
-The `ros::spin()` function waits until you kill the process with `Ctrl+C`. If using `ros::spinOnce()` it is executed only once.
+The `ros::spin()` function waits until you kill the process with `Ctrl+C`. If using `ros::spinOnce()` it is executed only once. <br>
+
+To get time in seconds: 
+```
+ros::Time::now().toSec()
+```
+
+You can create messages and access their member data like:
+```
+geometry_msgs::Twist velocity_msg;
+velocity_msg.linear.x = speed;
+```
