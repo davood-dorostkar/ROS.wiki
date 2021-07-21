@@ -57,8 +57,10 @@ ros::Rate loop(100);
 loop.sleep();
 ```
 
-The `ros::spin()` function waits until you kill the process with `Ctrl+C`. If using `ros::spinOnce()` it is executed only once. <br>
+The `ros::spin()` function waits until you kill the process with `Ctrl+C`. If using `ros::spinOnce()` it is executed only once.
+***
 
+### Time
 To get time in seconds: 
 ```
 ros::Time::now().toSec()
