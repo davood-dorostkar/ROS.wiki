@@ -1,0 +1,5 @@
+### Configuration
+```
+  <build_depend>message_generation</build_depend>
+  <exec_depend>message_runtime</exec_depend>
+```
