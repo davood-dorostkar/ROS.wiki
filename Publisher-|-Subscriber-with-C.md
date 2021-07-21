@@ -1,8 +1,9 @@
-You need to have a packaged created in the ROS workspace. Inside package's `src` place your `.cpp` files. <br>
+You need to have a package created in the ROS workspace. Inside package's `src` place your `.cpp` files. <br>
 
 Every time you make changes to your files, you have to re-make with `catkin_make` in the workspace folder. <br>
 
-Two file types can be run in ROS: **python files** and **binary files**. C++ files are being compiled to binary before execution. <br>
+Two file types can be run in ROS: **python files** and **binary files**. C++ files are being compiled to binary before execution. 
+***
 
 The overall structure of a node is like:
 ```
@@ -38,7 +39,8 @@ velocityCommand.publish(velocity_msg);
 
 ```
 
-However, the subscriber line is enough as soon as you define the callback function (here `updatePose`). Here it is subscribing to the `/turtle1/pose` topic that has a message of type `turtlesim::Pose::ConstPtr`<br>
+However, the subscriber line is enough as soon as you define the callback function (here `updatePose`). Here it is subscribing to the `/turtle1/pose` topic that has a message of type `turtlesim::Pose::ConstPtr`.
+***
 
 The `ros::Rate` object handles the frequency at which data transfer is being done. You can then execute it like:
 ```
