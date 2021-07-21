@@ -6,7 +6,7 @@ Every time you make changes to your files, you have to re-make with `catkin_make
 Two file types can be run in ROS: **python files** and **binary files**. C++ files are being compiled to binary before execution. 
 ***
 ### Configuration For C++ only
-In` CMakeLists.txt`:
+In `CMakeLists.txt`:
 ```
 add_executable(<package> src/file.cpp)
 ```
